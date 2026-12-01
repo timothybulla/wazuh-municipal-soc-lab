@@ -21,3 +21,4 @@
 --- 
 
 ## 3\. Network Architecture &amp; Telemetry Pipeline The lab is hosted locally on \*\*VMware Workstation Pro\*\* utilizing an isolated NAT virtual network (\*\*VMnet8\*\*):
+\`\`\`mermaid graph TD Host["Host OS (Windows 11 Pro)<br />NAT Gateway &amp; Internet"] --&gt; VMnet8["VMware Virtual Switch (VMnet8)<br />Subnet: 192.168.225.0/24"] VMnet8 --&gt;|Telemetry TCP 1514/1515| Wazuh["Wazuh SIEM VM (Amazon Linux 2023)<br />IP: 192.168.225.128<br />Manager / Indexer / Dashboard"] VMnet8 --&gt;|Monitored Subnet| Ubuntu["Target Endpoint 01 (Ubuntu Server 26.04)<br />IP: 192.168.225.130<br />Wazuh Agent v4.14 (Active)"] Ubuntu -.-&gt;|Planned Next Step| Win11["Target Endpoint 02 (Windows 11 Enterprise)<br />Sysmon Process Telemetry (Event ID 4688)"] style Wazuh fill:#1f425f,stroke:#fff,stroke-width:2px,color:#fff style Ubuntu fill:#2b7489,stroke:#fff,stroke-width:2px,color:#fff style Win11 fill:#4a5568,stroke:#cbd5e0,stroke-dasharray: 5 5,color:#fff \`\`\`
