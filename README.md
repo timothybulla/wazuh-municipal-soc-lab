@@ -1,5 +1,5 @@
-\# Open-Source Municipal SOC Lab: Wazuh SIEM &amp; Endpoint Telemetry 
-\*\*Work Role Alignment:\*\* CISA NICE Framework — Defensive Cybersecurity (\*\*PD-WRL-001\*\*)  
+\# Open-Source Municipal SOC Lab: Wazuh SIEM &amp; Endpoint Telemetry
+\*\*Work Role Alignment:\*\* CISA NICE Framework — Defensive Cybersecurity (\*\*PD-WRL-001\*\*) 
 \*\*Primary Standards:\*\* NIST CSF 2.0 (DE.CM, RS.RP)  | NIST SP 800-53 Rev. 5 (AC-3, AU-6, IR-4, SC-7)  | MITRE ATT&amp;CK (T1110) 
 
 --- 
