@@ -1,0 +1,1 @@
+# wazuh-municipal-soc-lab
